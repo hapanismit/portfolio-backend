@@ -1,9 +1,5 @@
 package com.smithapani.portfolio.model;
 
-import jakarta.validation.constraints.Email;
-import jakarta.validation.constraints.NotBlank;
-import jakarta.validation.constraints.Size;
-
 import java.util.List;
 
 /**
@@ -53,11 +49,5 @@ public final class Models {
             List<Experience> experience,
             List<Education> education,
             List<Publication> publications) {
-    }
-
-    public record ContactMessage(
-            @NotBlank @Size(max = 100) String name,
-            @NotBlank @Email String email,
-            @NotBlank @Size(max = 2000) String message) {
     }
 }
